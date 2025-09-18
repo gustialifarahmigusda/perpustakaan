@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Roboto&display=swap');
+*{
+    font-family: comic sans ms;
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+.wrapper{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    opacity: .7;
+    background-color: rgb(245, 183, 183);
+}
+body {
+    background-color: rgb(124, 63, 63);
+    color: rgb(0, 0, 0);
+    width: 100%;
+}
+.header{
+    z-index: 2;
+    width: 100%;
+    padding: 5px;
+    background: rgb(201, 69, 69);
+    margin: 5px auto;
+    border-radius: 5px;
+    text-align: center;
+}
+.header p{
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+.nav{
+    margin: auto;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 100%
+    font-size: 30px;
+}
+.nav ul{
+    background-color: rgb(110, 0, 0);
+    list-style: none;
+    position: relative;
+    display: inline-table;
+    width: 100%;
+}
+.nav ul li{
+    float: left;
+}
+.nav ul li:hover{
+    background: rgb(255, 255, 255);
+}
+.nav ul li:hover a{
+    color: rgb(255, 0, 0);
+    width: 100%;
+}
+.nav ul li a{
+    display: flex;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    width: 100%;
+}
+table{
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 35%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    box-shadow: 0 5px 2px 0 0 rgb(221, 147, 147);
+    background-color: rgb(191, 103, 103);
+    text-align: center;
+}
+th,td{
+    padding: 10px;  5px;
+    width:20px;
+}
+th{
+    background: rgb(155, 80, 70);
+    color: rgb(243, 237, 237);
+    text-transform: uppercase;
+    font-family: comic sans ms;
+}
+td{
+    font-family: comic sans ms;
+    color: rgb(247, 238, 238);
+}
+tr:nth-child(odd){
+    background-color: rgb(142, 34, 15);
+}
+h1{
+    color: black;
+}

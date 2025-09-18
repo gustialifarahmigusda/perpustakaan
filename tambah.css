@@ -1,0 +1,36 @@
+body{
+    background: linear-gradient(to right, #c0c0c0,#ea7373,#ffffff);
+}
+.wrap{
+    width: 40%;
+    margin: auto;
+    color: aliceblue;
+    border-radius: 20px;
+    font-family: comic sans ms;
+    background-color: rgba(209, 87, 87, 0.365);
+}
+.container{
+    padding: 5px;
+    margin: 15%;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+table{
+    margin: auto;
+    padding-bottom: 5px;
+}
+table td{
+    padding: 5px;
+}
+button{
+    width: 56px;
+    font-family: comic sans ms;
+    height: 35px;
+    background-color: #ff6f6f;
+    color: #ffffff;
+    border-radius: 5px;
+}

@@ -1,0 +1,41 @@
+body{background-image: linear-gradient(rgba(212, 129, 129, 0.5),rgba(212, 129, 129, 0.5)),url(perpustakaan.jpg);
+    padding: 25px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrap{
+width: 35%;
+margin: auto;
+color: rgb(255, 255, 255);
+border-radius: 40px;
+font-family: comic sans ms;
+background-color: rgba(255, 118, 118, 0.539);
+}
+.container{
+padding: 50px;
+margin: 15%;
+}
+h1{
+text-align: center;
+}
+h2{
+text-align: center;
+}
+table{
+margin: auto;
+padding-bottom: 5px;
+}
+table td{
+padding: 5px;
+}
+button{
+width: 40px;
+font-family: comic sans ms;
+height: 35px;
+background-color: #696969;
+color: #ffffff;
+border-radius: 5px;
+}
